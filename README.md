@@ -1,6 +1,6 @@
 # 대한민국 판례 (South Korea: court decisions)
 
-Private companion of [lexifina/south-korea-law](https://github.com/lexifina/south-korea-law).
+Companion of [lexifina/south-korea-law](https://github.com/lexifina/south-korea-law).
 
 - **Source:** 국가법령정보센터 (www.law.go.kr) 판례, 대법원 (Supreme Court) decisions published there. Decisions that
   law.go.kr only links to on other sites are not included.

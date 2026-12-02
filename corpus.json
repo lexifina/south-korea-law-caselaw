@@ -1,0 +1,11 @@
+{
+  "path": "south-korea/national/caselaw",
+  "name": "Case law: 대한민국 판례 (South Korea: court decisions)",
+  "language": "ko",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "kr/national/caselaw",
+  "coverage": "0 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
